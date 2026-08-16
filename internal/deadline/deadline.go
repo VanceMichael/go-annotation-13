@@ -53,9 +53,6 @@ func AddWorkdays(start time.Time, n int) time.Time {
 	}
 	d := start
 	added := 0
-	if IsWorkday(d) {
-		added++
-	}
 	for added < n {
 		d = d.AddDate(0, 0, 1)
 		if IsWorkday(d) {
